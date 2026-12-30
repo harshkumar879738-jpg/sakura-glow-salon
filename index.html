@@ -1,4 +1,18 @@
 <!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -282,159 +296,6 @@
             .hero h1 { font-size: 1.9rem; }
         }
     </style>
-
-    <!-- HINATA BRIDE + TRANSPARENT GLASS + HEAVY CHERRY BLOSSOMS PATCH -->
-    <style>
-        header, .hero, .card {
-            background: rgba(255, 255, 255, 0.28) !important;
-            backdrop-filter: blur(10px) !important;
-            -webkit-backdrop-filter: blur(10px) !important;
-            border: 2px solid rgba(255, 94, 156, 0.55) !important;
-        }
-
-        body.night-mode header,
-        body.night-mode .hero,
-        body.night-mode .card {
-            background: rgba(15, 23, 42, 0.38) !important;
-            border: 2px solid rgba(255, 77, 148, 0.55) !important;
-        }
-
-        .bride-frame {
-            background: rgba(255, 240, 245, 0.25) !important;
-            backdrop-filter: blur(6px) !important;
-            border: 2px solid rgba(255, 94, 156, 0.6) !important;
-            box-shadow: 0 0 25px rgba(255, 183, 213, 0.35) !important;
-        }
-
-        .sakura-container {
-            z-index: 1 !important;
-        }
-        .petal {
-            background: linear-gradient(135deg, #ffc2d9, #ff7eb3) !important;
-            box-shadow: 0 0 8px rgba(255, 126, 179, 0.6) !important;
-            opacity: 0.9 !important;
-        }
-    </style>
-
-    <!-- REAL JAPAN CHERRY BLOSSOM BACKGROUND + ULTRA TRANSPARENT GLASS PATCH -->
-    <style>
-        body {
-            background: #1a0b12 !important;
-        }
-
-        .sakura-bg-wrap {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            z-index: -2;
-            overflow: hidden;
-        }
-
-        .sakura-bg-slide {
-            position: absolute;
-            width: 100%; height: 100%;
-            background-size: cover;
-            background-position: center;
-            opacity: 0;
-            transform: scale(1.04);
-            transition: opacity 2.5s ease-in-out, transform 9s ease-out;
-        }
-
-        .sakura-bg-slide.active {
-            opacity: 1;
-            transform: scale(1.12);
-        }
-
-        .sakura-bg-wrap::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, rgba(20, 5, 15, 0.22), rgba(20, 5, 15, 0.42));
-        }
-
-        header, .hero, .card {
-            background: rgba(255, 255, 255, 0.12) !important;
-            backdrop-filter: blur(5px) !important;
-            -webkit-backdrop-filter: blur(5px) !important;
-            border: 1.5px solid rgba(255, 255, 255, 0.45) !important;
-            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2) !important;
-            color: #ffffff !important;
-        }
-
-        .bride-frame {
-            background: rgba(255, 255, 255, 0.08) !important;
-            backdrop-filter: blur(3px) !important;
-            border: 1.5px solid rgba(255, 183, 213, 0.65) !important;
-        }
-
-        .hero h1, .card h3, .section-title h2, .logo {
-            color: #ffffff !important;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65) !important;
-        }
-
-        .hero h1 span, .price, .section-title span, .jp-sub {
-            color: #ffb7d5 !important;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75) !important;
-        }
-
-        .hero p, .card p, footer {
-            color: #fff1f5 !important;
-            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8) !important;
-        }
-
-        .card-icon {
-            background: rgba(255, 255, 255, 0.2) !important;
-            border: 1.5px solid rgba(255, 255, 255, 0.5) !important;
-            color: #ffb7d5 !important;
-        }
-    </style>
-
-    <!-- REAL HINATA IMAGE FRAME STYLES -->
-    <style>
-        .bride-frame {
-            padding: 6px !important;
-            height: 330px !important;
-            display: flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            border-radius: 22px !important;
-            overflow: hidden !important;
-            background: rgba(255, 255, 255, 0.12) !important;
-            border: 2px solid rgba(255, 183, 213, 0.8) !important;
-            box-shadow: 0 0 28px rgba(255, 94, 156, 0.45) !important;
-            position: relative !important;
-        }
-
-        .hinata-photo {
-            width: 100% !important;
-            height: 100% !important;
-            object-fit: cover !important;
-            object-position: center 30% !important;
-            border-radius: 17px !important;
-            display: block !important;
-            transition: transform 0.5s ease !important;
-        }
-
-        .bride-frame:hover .hinata-photo {
-            transform: scale(1.06) !important;
-        }
-
-        .bride-frame .jp-vertical {
-            z-index: 5 !important;
-            top: 16px !important;
-            right: 16px !important;
-            background: rgba(20, 5, 15, 0.55) !important;
-            color: #ffb7d5 !important;
-            border: 1px solid rgba(255, 183, 213, 0.7) !important;
-            backdrop-filter: blur(6px) !important;
-        }
-
-        @media (max-width: 768px) {
-            .bride-frame {
-                height: 300px !important;
-            }
-        }
-    </style>
 </head>
 <body>
 
@@ -463,15 +324,49 @@
             </a>
         </div>
 
-        <!-- Hinata Bride Photo Frame -->
+        <!-- Custom Anime Bride SVG Art (Works 100% Offline) -->
         <div class="bride-frame">
-            <div class="jp-vertical">ヒナタ・花嫁</div>
-            <img
-                src="IMG_20261230_205909.jpg"
-                alt="Hinata Anime Bride"
-                class="hinata-photo"
-                onerror="this.alt='Photo nahi mili! IMG_20261230_205909.jpg ko isi folder me rakho.';"
-            >
+            <div class="jp-vertical">花嫁の美しさ</div>
+            <svg viewBox="0 0 260 280" width="100%" height="250" xmlns="http://www.w3.org/2000/svg">
+                <!-- Glowing Halo -->
+                <circle cx="130" cy="125" r="88" fill="#ffffff" opacity="0.6"/>
+                <!-- Bridal Veil (Dupatta/Veil) -->
+                <path d="M55 110 Q130 15 205 110 L230 270 L30 270 Z" fill="#fff1f2" stroke="#ff5e9c" stroke-width="3" opacity="0.9"/>
+                <!-- Back Long Anime Hair -->
+                <path d="M68 100 Q60 190 75 265 L185 265 Q200 190 192 100 Z" fill="#2e1065"/>
+                <!-- Bridal Lehenga / Dress -->
+                <path d="M75 265 Q130 205 185 265 Z" fill="#ff5e9c" stroke="#1e1b4b" stroke-width="2.5"/>
+                <path d="M100 235 Q130 250 160 235" fill="none" stroke="#fde047" stroke-width="3"/>
+                <!-- Neck & Necklace -->
+                <rect x="118" y="185" width="24" height="32" rx="10" fill="#ffe4d6"/>
+                <path d="M108 215 Q130 232 152 215" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="130" cy="226" r="4" fill="#ff5e9c"/>
+                <!-- Anime Face -->
+                <path d="M85 115 Q85 192 130 198 Q175 192 175 115 Q175 68 130 68 Q85 68 85 115 Z" fill="#ffedd5" stroke="#1e1b4b" stroke-width="2.5"/>
+                <!-- Anime Blush -->
+                <ellipse cx="102" cy="154" rx="10" ry="5" fill="#ff85b3" opacity="0.65"/>
+                <ellipse cx="158" cy="154" rx="10" ry="5" fill="#ff85b3" opacity="0.65"/>
+                <!-- Big Sparkly Anime Eyes -->
+                <ellipse cx="108" cy="138" rx="11" ry="13" fill="#1e1b4b"/>
+                <ellipse cx="108" cy="141" rx="8" ry="8" fill="#8b5cf6"/>
+                <circle cx="104" cy="134" r="3.5" fill="#ffffff"/>
+                <circle cx="112" cy="143" r="1.8" fill="#ffffff"/>
+
+                <ellipse cx="152" cy="138" rx="11" ry="13" fill="#1e1b4b"/>
+                <ellipse cx="152" cy="141" rx="8" ry="8" fill="#8b5cf6"/>
+                <circle cx="148" cy="134" r="3.5" fill="#ffffff"/>
+                <circle cx="156" cy="143" r="1.8" fill="#ffffff"/>
+                <!-- Cute Smile & Bindi -->
+                <circle cx="130" cy="118" r="3" fill="#ff2a7a"/>
+                <path d="M123 170 Q130 177 137 170" fill="none" stroke="#be185d" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Front Anime Bangs -->
+                <path d="M80 118 Q95 75 130 65 Q165 75 180 118 Q160 88 145 112 Q132 82 115 112 Q98 88 80 118 Z" fill="#2e1065"/>
+                <!-- Sakura Hairpin & Maang Tikka -->
+                <circle cx="92" cy="86" r="10" fill="#ff5e9c" stroke="#1e1b4b" stroke-width="2"/>
+                <circle cx="92" cy="86" r="3.5" fill="#fde047"/>
+                <line x1="130" y1="68" x2="130" y2="95" stroke="#f59e0b" stroke-width="2.5"/>
+                <circle cx="130" cy="98" r="5" fill="#fde047" stroke="#f59e0b" stroke-width="2"/>
+            </svg>
         </div>
     </section>
 
@@ -509,7 +404,7 @@
         <div class="card">
             <div>
                 <div class="card-icon"><i class="fa-solid fa-scissors"></i></div>
-                <h3>Silk Hair &amp; Curls</h3>
+                <h3>Silk Hair & Curls</h3>
                 <p>Smooth anime-like silky hair spa, layered cut aur floral bridal hair accessories.</p>
             </div>
             <div class="price-row">
@@ -524,8 +419,8 @@
     </footer>
 
     <script>
-        // Falling Sakura Petals Generator (50 petals total)
-        const sakuraBox = document.getElementById('sakura');
+        // Falling Sakura Petals Generator
+        const container = document.getElementById('sakura');
         for (let i = 0; i < 22; i++) {
             const p = document.createElement('div');
             p.className = 'petal';
@@ -534,51 +429,332 @@
             p.style.height = (Math.random() * 10 + 10) + 'px';
             p.style.animationDuration = (Math.random() * 5 + 6) + 's';
             p.style.animationDelay = (Math.random() * 5) + 's';
-            sakuraBox.appendChild(p);
-        }
-        for (let i = 0; i < 28; i++) {
-            const p = document.createElement('div');
-            p.className = 'petal';
-            p.style.left = Math.random() * 100 + 'vw';
-            const size = Math.random() * 12 + 10;
-            p.style.width = size + 'px';
-            p.style.height = (size * 0.75) + 'px';
-            p.style.animationDuration = (Math.random() * 5 + 5) + 's';
-            p.style.animationDelay = (Math.random() * 4) + 's';
-            sakuraBox.appendChild(p);
+            container.appendChild(p);
         }
 
         // Day Sakura <-> Night Tokyo Vibe Switcher
         function toggleVibe() {
             document.body.classList.toggle('night-mode');
         }
-
-        // Real Cherry Blossom Photos (Japan Sakura Trees, Pathway & Pagoda)
-        const sakuraImages = [
-            "https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1600&q=80",
-            "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=80",
-            "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=1600&q=80",
-            "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1600&q=80"
-        ];
-
-        const bgWrap = document.createElement('div');
-        bgWrap.className = 'sakura-bg-wrap';
-        sakuraImages.forEach((url, idx) => {
-            const div = document.createElement('div');
-            div.className = 'sakura-bg-slide' + (idx === 0 ? ' active' : '');
-            div.style.backgroundImage = `url('${url}')`;
-            bgWrap.appendChild(div);
-        });
-        document.body.prepend(bgWrap);
-
-        // Slow-mo smooth slideshow
-        let sIdx = 0;
-        const sSlides = document.querySelectorAll('.sakura-bg-slide');
-        setInterval(() => {
-            sSlides[sIdx].classList.remove('active');
-            sIdx = (sIdx + 1) % sSlides.length;
-            sSlides[sIdx].classList.add('active');
-        }, 6500);
     </script>
+    <!-- HINATA BRIDE + TRANSPARENT GLASS + HEAVY CHERRY BLOSSOMS PATCH -->
+<style>
+    /* 1. Sabhi cards aur boxes ko transparent glass banana */
+    header, .hero, .card {
+        background: rgba(255, 255, 255, 0.28) !important;
+        backdrop-filter: blur(10px) !important;
+        -webkit-backdrop-filter: blur(10px) !important;
+        border: 2px solid rgba(255, 94, 156, 0.55) !important;
+    }
+
+    body.night-mode header,
+    body.night-mode .hero,
+    body.night-mode .card {
+        background: rgba(15, 23, 42, 0.38) !important;
+        border: 2px solid rgba(255, 77, 148, 0.55) !important;
+    }
+
+    /* Bride frame ko bhi transparent rakhna taaki piche ke sakura dikhein */
+    .bride-frame {
+        background: rgba(255, 240, 245, 0.25) !important;
+        backdrop-filter: blur(6px) !important;
+        border: 2px solid rgba(255, 94, 156, 0.6) !important;
+        box-shadow: 0 0 25px rgba(255, 183, 213, 0.35) !important;
+    }
+
+    /* Cherry Blossoms ko aur zyada clear aur glowing banana */
+    .sakura-container {
+        z-index: 1 !important;
+    }
+    .petal {
+        background: linear-gradient(135deg, #ffc2d9, #ff7eb3) !important;
+        box-shadow: 0 0 8px rgba(255, 126, 179, 0.6) !important;
+        opacity: 0.9 !important;
+    }
+</style>
+
+<script>
+    // 1. Extra Cherry Blossoms add karna (piche jhadte hue)
+    const sakuraBox = document.getElementById('sakura');
+    for (let i = 0; i < 28; i++) {
+        const p = document.createElement('div');
+        p.className = 'petal';
+        p.style.left = Math.random() * 100 + 'vw';
+        const size = Math.random() * 12 + 10;
+        p.style.width = size + 'px';
+        p.style.height = (size * 0.75) + 'px';
+        p.style.animationDuration = (Math.random() * 5 + 5) + 's';
+        p.style.animationDelay = (Math.random() * 4) + 's';
+        sakuraBox.appendChild(p);
+    }
+
+    // 2. Purane SVG ko Hinata-Style Bridal Character se replace karna
+    const brideFrame = document.querySelector('.bride-frame');
+    if (brideFrame) {
+        brideFrame.innerHTML = `
+            <div class="jp-vertical">ヒナタ・花嫁</div>
+            <svg viewBox="0 0 260 280" width="100%" height="260" xmlns="http://www.w3.org/2000/svg">
+                <!-- Soft Sakura Glow behind Hinata -->
+                <circle cx="130" cy="130" r="90" fill="#fbcfe8" opacity="0.35"/>
+                
+                <!-- Traditional White Bridal Kimono / Veil -->
+                <path d="M55 268 Q130 200 205 268 Z" fill="#ffffff" stroke="#fbcfe8" stroke-width="2.5"/>
+                <!-- Red/Pink Inner Kimono Collar -->
+                <path d="M108 214 L130 245 L152 214" fill="none" stroke="#ff5e9c" stroke-width="5" stroke-linecap="round"/>
+                <path d="M113 218 L130 240 L147 218" fill="none" stroke="#fde047" stroke-width="2"/>
+
+                <!-- Hinata's Long Straight Dark Indigo-Blue Hair (Back) -->
+                <path d="M62 110 Q58 200 68 268 L192 268 Q202 200 198 110 Q190 55 130 55 Q70 55 62 110 Z" fill="#1e1b4b"/>
+                <!-- Blue-Violet Hair Shine -->
+                <path d="M75 110 Q130 95 185 110" fill="none" stroke="#6366f1" stroke-width="3" opacity="0.45"/>
+
+                <!-- Neck -->
+                <rect x="119" y="185" width="22" height="32" rx="10" fill="#ffedd5"/>
+
+                <!-- Face (Soft & Gentle) -->
+                <path d="M88 118 Q88 190 130 196 Q172 190 172 118 Q172 74 130 74 Q88 74 88 118 Z" fill="#fff1e6" stroke="#312e81" stroke-width="2"/>
+
+                <!-- Shy Anime Blush -->
+                <ellipse cx="102" cy="154" rx="11" ry="5" fill="#ff85b3" opacity="0.6"/>
+                <ellipse cx="158" cy="154" rx="11" ry="5" fill="#ff85b3" opacity="0.6"/>
+
+                <!-- Hinata's Signature Pale Lavender / Byakugan-Style Soft Eyes -->
+                <!-- Left Eye -->
+                <ellipse cx="108" cy="138" rx="11" ry="12" fill="#e9d5ff" stroke="#312e81" stroke-width="2"/>
+                <ellipse cx="108" cy="139" rx="7" ry="8" fill="#d8b4fe"/>
+                <circle cx="104" cy="134" r="3.5" fill="#ffffff"/>
+                <path d="M95 132 Q108 122 120 132" fill="none" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Right Eye -->
+                <ellipse cx="152" cy="138" rx="11" ry="12" fill="#e9d5ff" stroke="#312e81" stroke-width="2"/>
+                <ellipse cx="152" cy="139" rx="7" ry="8" fill="#d8b4fe"/>
+                <circle cx="148" cy="134" r="3.5" fill="#ffffff"/>
+                <path d="M140 132 Q152 122 165 132" fill="none" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Gentle Shy Smile -->
+                <path d="M124 170 Q130 175 136 170" fill="none" stroke="#be185d" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Hinata's Signature Straight Forehead Bangs + Side Locks -->
+                <path d="M78 122 L85 75 Q130 58 175 75 L182 122 L166 116 L160 112 L100 112 L94 116 Z" fill="#1e1b4b"/>
+                <!-- Side Hair Strands framing face -->
+                <path d="M78 115 Q74 175 84 225 L94 218 Q86 170 90 115 Z" fill="#1e1b4b"/>
+                <path d="M182 115 Q186 175 176 225 L166 218 Q174 170 170 115 Z" fill="#1e1b4b"/>
+
+                <!-- Sakura Floral Bridal Hair Ornament -->
+                <g transform="translate(86, 84)">
+                    <circle cx="0" cy="-7" r="6" fill="#ffb7d5"/>
+                    <circle cx="7" cy="-2" r="6" fill="#ff85b3"/>
+                    <circle cx="4" cy="6" r="6" fill="#ffb7d5"/>
+                    <circle cx="-4" cy="6" r="6" fill="#ff85b3"/>
+                    <circle cx="-7" cy="-2" r="6" fill="#ffb7d5"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#fde047"/>
+                </g>
+            </svg>
+        `;
+    }
+</script>
+<!-- REAL JAPAN CHERRY BLOSSOM BACKGROUND + ULTRA TRANSPARENT GLASS PATCH -->
+<style>
+    /* 1. Real Cherry Blossom Slow-Mo Background */
+    body {
+        background: #1a0b12 !important;
+    }
+
+    .sakura-bg-wrap {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        z-index: -2;
+        overflow: hidden;
+    }
+
+    .sakura-bg-slide {
+        position: absolute;
+        width: 100%; height: 100%;
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transform: scale(1.04);
+        transition: opacity 2.5s ease-in-out, transform 9s ease-out;
+    }
+
+    .sakura-bg-slide.active {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+
+    /* Halka sa dark-pink tint taaki text padhne me aasaan rahe */
+    .sakura-bg-wrap::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(20, 5, 15, 0.22), rgba(20, 5, 15, 0.42));
+    }
+
+    /* 2. Ultra-Transparent Glass (Piche ka scene poora dikhega) */
+    header, .hero, .card {
+        background: rgba(255, 255, 255, 0.12) !important;
+        backdrop-filter: blur(5px) !important;
+        -webkit-backdrop-filter: blur(5px) !important;
+        border: 1.5px solid rgba(255, 255, 255, 0.45) !important;
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2) !important;
+        color: #ffffff !important;
+    }
+
+    .bride-frame {
+        background: rgba(255, 255, 255, 0.08) !important;
+        backdrop-filter: blur(3px) !important;
+        border: 1.5px solid rgba(255, 183, 213, 0.65) !important;
+    }
+
+    /* 3. Text ko crisp & readable rakhna transparent background par */
+    .hero h1, .card h3, .section-title h2, .logo {
+        color: #ffffff !important;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65) !important;
+    }
+
+    .hero h1 span, .price, .section-title span, .jp-sub {
+        color: #ffb7d5 !important;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75) !important;
+    }
+
+    .hero p, .card p, footer {
+        color: #fff1f5 !important;
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8) !important;
+    }
+
+    .card-icon {
+        background: rgba(255, 255, 255, 0.2) !important;
+        border: 1.5px solid rgba(255, 255, 255, 0.5) !important;
+        color: #ffb7d5 !important;
+    }
+</style>
+
+<script>
+    // Real Cherry Blossom Photos (Japan Sakura Trees, Pathway & Pagoda)
+    const sakuraImages = [
+        "https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1600&q=80",
+        "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1600&q=80",
+        "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=1600&q=80",
+        "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1600&q=80"
+    ];
+
+    const bgWrap = document.createElement('div');
+    bgWrap.className = 'sakura-bg-wrap';
+    sakuraImages.forEach((url, idx) => {
+        const div = document.createElement('div');
+        div.className = 'sakura-bg-slide' + (idx === 0 ? ' active' : '');
+        div.style.backgroundImage = `url('${url}')`;
+        bgWrap.appendChild(div);
+    });
+    document.body.prepend(bgWrap);
+
+    // Slow-mo smooth slideshow
+    let sIdx = 0;
+    const sSlides = document.querySelectorAll('.sakura-bg-slide');
+    setInterval(() => {
+        sSlides[sIdx].classList.remove('active');
+        sIdx = (sIdx + 1) % sSlides.length;
+        sSlides[sIdx].classList.add('active');
+    }, 6500);
+</script>
+<!-- REAL HINATA IMAGE PATCH (Replaces SVG) -->
+<style>
+    .bride-frame {
+        padding: 6px !important;
+        height: 330px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        border-radius: 22px !important;
+        overflow: hidden !important;
+        background: rgba(255, 255, 255, 0.12) !important;
+        border: 2px solid rgba(255, 183, 213, 0.8) !important;
+        box-shadow: 0 0 28px rgba(255, 94, 156, 0.45) !important;
+        position: relative !important;
+    }
+
+    .hinata-photo {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 30% !important;
+        border-radius: 17px !important;
+        display: block !important;
+        transition: transform 0.5s ease !important;
+    }
+
+    .bride-frame:hover .hinata-photo {
+        transform: scale(1.06) !important;
+    }
+
+    .bride-frame .jp-vertical {
+        z-index: 5 !important;
+        top: 16px !important;
+        right: 16px !important;
+        background: rgba(20, 5, 15, 0.55) !important;
+        color: #ffb7d5 !important;
+        border: 1px solid rgba(255, 183, 213, 0.7) !important;
+        backdrop-filter: blur(6px) !important;
+    }
+
+    @media (max-width: 768px) {
+        .bride-frame {
+            height: 300px !important;
+        }
+    }
+</style>
+
+<script>
+    (function () {
+        const frame = document.querySelector('.bride-frame');
+        if (frame) {
+            frame.innerHTML = `
+                <div class="jp-vertical">ヒナタ・花嫁</div>
+                <img 
+                    src="hinata.jpg" 
+                    alt="Hinata Anime Bride" 
+                    class="hinata-photo"
+                    onerror="this.alt='hinata.jpg nahi mili! Photo ko usi folder me hinata.jpg naam se rakho.';"
+                >
+            `;
+        }
+    })();
+</script>
+<!-- REAL HINATA PHOTO PATCH (IMG_20261230_205909.jpg) -->
+<script>
+    (function () {
+        const frame = document.querySelector('.bride-frame');
+        if (frame) {
+            frame.innerHTML = `
+                <div class="jp-vertical">ヒナタ・花嫁</div>
+                <img 
+                    src="IMG_20261230_205909.jpg" 
+                    alt="Hinata Anime Bride" 
+                    class="hinata-photo"
+                    onerror="this.alt='Photo nahi mili! Spck Editor me IMG_20261230_205909.jpg ko anime-salon.html wale folder me import karo.';"
+                >
+            `;
+        }
+    })();
+</script>
+<!-- REAL HINATA PHOTO PATCH (IMG_20261230_205909.jpg) -->
+<script>
+    (function () {
+        const frame = document.querySelector('.bride-frame');
+        if (frame) {
+            frame.innerHTML = `
+                <div class="jp-vertical">ヒナタ・花嫁</div>
+                <img 
+                    src="IMG_20261230_205909.jpg" 
+                    alt="Hinata Anime Bride" 
+                    class="hinata-photo"
+                    onerror="this.alt='Photo nahi mili! Spck Editor me IMG_20261230_205909.jpg ko anime-salon.html wale folder me import karo.';"
+                >
+            `;
+        }
+    })();
+</script>
+
 </body>
 </html>
